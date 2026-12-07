@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Chemistry learning outcomes organised by lecture topic, with mastery, highlights, complete worked examples and flip cards.">
+  <meta name="color-scheme" content="light">
+  <title>Chemistry learning outcomes</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css?v=28">
+  <script defer src="data/syllabus.js?v=58"></script>
+  <script defer src="app.js?v=58"></script>
+</head>
+<body>
+  <a class="skip-link" href="#learning-outcomes">Skip to learning outcomes</a>
+  <main class="page">
+    <nav class="topic-navigation" aria-label="Lecture topic navigation">
+      <button type="button" id="select-topic" class="select-topic" aria-haspopup="dialog" aria-controls="topic-drawer" aria-expanded="false"><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>Select topic</button>
+    </nav>
+    <header class="page-header">
+      <h1 id="topic-title">01 Redox Reactions</h1>
+      <div class="mastery" id="mastery" data-level="orange">
+        <div class="mastery-summary"><span id="mastery-label">Mastery</span><span id="mastery-count">0 / 2</span><span id="mastery-percent">0%</span></div>
+        <div class="mastery-track" id="mastery-progress" role="progressbar" aria-labelledby="mastery-label" aria-valuemin="0" aria-valuemax="2" aria-valuenow="0"><div class="mastery-fill" id="mastery-fill"></div></div>
+      </div>
+    </header>
+    <section class="topic-content" aria-labelledby="content-heading">
+      <h2 id="content-heading">Content</h2>
+      <ul id="content-list"></ul>
+    </section>
+    <section id="topic-context" class="topic-context" aria-label="Syllabus context" hidden></section>
+    <section id="learning-outcomes" aria-labelledby="outcomes-heading">
+      <h2 id="outcomes-heading">Learning Outcomes</h2>
+      <p id="outcomes-note" class="outcome-context" hidden></p>
+      <p class="stem">Candidates should be able to:</p>
+      <div class="outcome-list" role="list" aria-label="Topic learning outcomes"></div>
+      <noscript><p>Please enable JavaScript to view the learning outcomes and worked examples.</p></noscript>
+    </section>
+  </main>
+  <dialog id="topic-drawer" class="topic-drawer" aria-labelledby="topic-drawer-title">
+    <div class="topic-drawer-header">
+      <h2 id="topic-drawer-title">Topics</h2>
+      <div id="overall-mastery" class="mastery overall-mastery" data-level="orange">
+        <span id="overall-mastery-percent" aria-hidden="true">0%</span>
+        <div id="overall-mastery-progress" class="mastery-track" role="progressbar" aria-label="Overall mastery" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="overall-mastery-fill" class="mastery-fill"></div></div>
+      </div>
+      <button type="button" id="close-topics" aria-label="Close topics">Close</button>
+    </div>
+    <nav id="topic-list" class="topic-list" aria-label="Select a lecture topic"></nav>
+  </dialog>
+  <p class="sr-only" id="interaction-status" aria-live="polite"></p>
+</body>
+</html>
