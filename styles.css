@@ -10,7 +10,7 @@ button:disabled { cursor: default; opacity: .5; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 .skip-link { position: absolute; left: 1rem; top: -5rem; padding: .65rem 1rem; background: #fff; z-index: 5; }
 .skip-link:focus { top: 1rem; }
-.page { --reference-width: 4.65rem; --outcome-indent: calc(2.3rem + var(--reference-width)); width: min(100% - 3rem, 54rem); margin: 2.5rem auto 2rem; }
+.page { --reference-width: 4.65rem; --outcome-indent: calc(2.3rem + var(--reference-width)); container-type: inline-size; width: min(100% - 3rem, 54rem); margin: 2.5rem auto 2rem; }
 .page-header { margin-bottom: 1.6rem; }
 .mastery { --mastery-colour: #df7627; --mastery-track: #fbe9db; margin-top: 1rem; }
 .mastery[data-level="yellow"] { --mastery-colour: #e8bd25; --mastery-track: #faf2ce; }
@@ -62,7 +62,8 @@ h2 { font-size: 1rem; margin: 0 0 .6rem; line-height: 1.4; }
 .flip-face.answer { transform: rotateY(180deg); }
 .flip-face img { width: 100%; height: 100%; object-fit: contain; }
 .card-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: .4rem; margin-bottom: .5rem; }
-.card-actions .card-button { font-size: .75rem; padding: .35rem .5rem; white-space: nowrap; }
+.material-section > .card-actions { width: 100cqw; margin-left: calc((100% - 100cqw) / 2); }
+.card-actions .card-button { width: 6.5rem; font-size: .75rem; padding: .35rem .5rem; white-space: nowrap; }
 .row-actions > .card-actions { margin: 0 0 0 auto; flex-wrap: nowrap; }
 .card-button.primary { color: #fff; border-color: #253a4e; background: #253a4e; }
 .card-button.primary:hover { background: #172d41; }
@@ -86,7 +87,7 @@ h2 { font-size: 1rem; margin: 0 0 .6rem; line-height: 1.4; }
   .row-actions { width: calc(100% + var(--outcome-indent)); margin-left: calc(-1 * var(--outcome-indent)); gap: .25rem; }
   .row-actions > .material-toggle { font-size: .75rem; gap: .4rem; }
   .row-actions > .card-actions { gap: .25rem; }
-  .row-actions > .card-actions .card-button { font-size: .6875rem; padding-inline: .25rem; }
+  .card-actions .card-button { font-size: .6875rem; padding-inline: .25rem; }
 }
 @media print {
   .row-actions, .material-panel, .page-footer, .skip-link { display: none !important; }
