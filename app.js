@@ -503,4 +503,11 @@
   });
   window.addEventListener('hashchange', applyRoute);
   applyRoute();
+  const welcome = document.getElementById('welcome-dialog');
+  welcome.addEventListener('close', () => {
+    document.body.classList.remove('welcome-open');
+    selectTopic.focus({preventScroll:true});
+  });
+  welcome.showModal();
+  document.body.classList.add('welcome-open');
 })();

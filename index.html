@@ -7,15 +7,16 @@
   <meta name="color-scheme" content="light">
   <title>Chemistry learning outcomes</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="styles.css?v=28">
-  <script defer src="data/syllabus.js?v=61"></script>
-  <script defer src="app.js?v=61"></script>
+  <link rel="stylesheet" href="styles.css?v=29">
+  <script defer src="data/syllabus.js?v=62"></script>
+  <script defer src="app.js?v=62"></script>
 </head>
 <body>
   <a class="skip-link" href="#learning-outcomes">Skip to learning outcomes</a>
   <main class="page">
     <nav class="topic-navigation" aria-label="Lecture topic navigation">
       <button type="button" id="select-topic" class="select-topic" aria-haspopup="dialog" aria-controls="topic-drawer" aria-expanded="false"><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span>Select topic</button>
+      <p class="subject-name">H2 Chemistry (9476)</p>
     </nav>
     <header class="page-header">
       <h1 id="topic-title">01 Redox Reactions</h1>
@@ -47,6 +48,11 @@
       <button type="button" id="close-topics" aria-label="Close topics">Close</button>
     </div>
     <nav id="topic-list" class="topic-list" aria-label="Select a lecture topic"></nav>
+  </dialog>
+  <dialog id="welcome-dialog" class="welcome-dialog" aria-labelledby="welcome-message" aria-describedby="welcome-guidance">
+    <p id="welcome-message">This is your personal interactive syllabus document.</p>
+    <p id="welcome-guidance">Use the highlight and checkbox functions strategically to track your learning progress!</p>
+    <form method="dialog"><button type="submit" id="close-welcome" autofocus>OK</button></form>
   </dialog>
   <p class="sr-only" id="interaction-status" aria-live="polite"></p>
 </body>

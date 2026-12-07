@@ -8,6 +8,8 @@ Download or clone this repository and open `index.html` in a browser. No install
 
 ## Features
 
+- Opening welcome message with OK and Escape dismissal.
+- H2 Chemistry (9476) beside Select topic.
 - Topic drawer with individual topic mastery and overall progress.
 - Independent checkboxes for learning-outcome subparts.
 - Click an outcome number or its text to cycle its highlight from no colour to yellow to green.
